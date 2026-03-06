@@ -12,4 +12,4 @@ https://gitcode.com/SMAT/HomeTrans 的临时文件仓库
 ### 用来生成对应版本app时使用的skill
 
 ## Notes
-### aegis可以直接用fix-compile版本的看代码，因为skill是边写边编译的，fix-compile的版本功能代码也有差异
+### aegis可以直接用fix-compile版本的看代码，因为skill是用增量模式来转换的，新增一段代码就编译一次的，fix-compile的版本app功能性和无后缀版本也有差异
