@@ -2,8 +2,14 @@
 
 https://gitcode.com/SMAT/HomeTrans 的临时文件仓库
 
-## original_apps 原始安卓应用
+## original_apps 
+### 原始安卓应用
 
-## transfer_results 转换后的鸿蒙版本，带fix_compile为修复编译错误的版本
+## transfer_results 
+### 转换后的鸿蒙版本，带fix_compile为修复编译错误的版本
 
-## skills 用来生成对应版本app时使用的skill
+## skills 
+### 用来生成对应版本app时使用的skill
+
+## Notes
+### aegis可以直接用fix-compile版本的看代码，因为skill是边写边编译的，fix-compile的版本功能代码也有差异
