@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/MediaPage",
+    "pages/ViewPagerPage",
+    "pages/VideoPlayerPage",
+    "pages/SearchPage",
+    "pages/SettingsPage",
+    "pages/EditPage",
+    "pages/SetWallpaperPage",
+    "pages/ManageFoldersPage"
+  ]
+}

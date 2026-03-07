@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.simplemobiletools.gallery.pro",
+    "vendor": "SimpleMobileTools",
+    "versionCode": 396,
+    "versionName": "6.28.1",
+    "icon": "$media:layered_image",
+    "label": "$string:app_name"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "float": [
+    { "name": "page_text_font_size", "value": "50fp" },
+    { "name": "dir_tmb_size", "value": "150vp" },
+    { "name": "medium_tmb_size", "value": "100vp" },
+    { "name": "sd_card_icon_size", "value": "20vp" },
+    { "name": "play_outline_icon_size", "value": "22vp" },
+    { "name": "favorite_list_icon_size", "value": "17vp" },
+    { "name": "selection_check_size", "value": "26vp" },
+    { "name": "drag_handle_size", "value": "34vp" },
+    { "name": "play_outline_size_big", "value": "96vp" },
+    { "name": "tmb_shadow_height", "value": "70vp" },
+    { "name": "media_side_slider_width", "value": "60vp" },
+    { "name": "video_player_play_pause_size", "value": "60vp" },
+    { "name": "list_view_folder_thumbnail_size", "value": "72vp" },
+    { "name": "bottom_actions_height", "value": "64vp" },
+    { "name": "bottom_editor_color_picker_size", "value": "48vp" },
+    { "name": "bottom_filters_thumbnail_size", "value": "76vp" },
+    { "name": "portrait_photos_stripe_height", "value": "48vp" },
+    { "name": "widget_initial_size", "value": "110vp" },
+    { "name": "full_brush_size", "value": "40vp" },
+    { "name": "sample_thumbnail_size", "value": "180vp" },
+    { "name": "toolbar_height", "value": "56vp" },
+    { "name": "grid_spacing", "value": "2vp" },
+    { "name": "thumbnail_radius", "value": "8vp" }
+  ]
+}
