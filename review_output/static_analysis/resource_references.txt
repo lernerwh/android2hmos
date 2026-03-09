@@ -1,0 +1,85 @@
+entry/src/main/ets/pages/MediaPage.ets:71:        Image($r('app.media.ic_public_arrow_left'))
+entry/src/main/ets/pages/MediaPage.ets:80:          TextInput({ placeholder: $r('app.string.search'), text: this.searchText })
+entry/src/main/ets/pages/MediaPage.ets:88:          Image($r('app.media.ic_public_cancel'))
+entry/src/main/ets/pages/MediaPage.ets:104:          Image($r('app.media.ic_public_cancel'))
+entry/src/main/ets/pages/MediaPage.ets:114:          Image($r('app.media.ic_public_share'))
+entry/src/main/ets/pages/MediaPage.ets:120:          Image($r('app.media.ic_public_delete'))
+entry/src/main/ets/pages/MediaPage.ets:134:          Image($r('app.media.ic_public_search_filled'))
+entry/src/main/ets/pages/MediaPage.ets:161:          Text($r('app.string.no_items_found'))
+entry/src/main/ets/pages/ManageFoldersPage.ets:38:        Image($r('app.media.ic_public_arrow_left'))
+entry/src/main/ets/pages/ManageFoldersPage.ets:54:          Image($r('app.media.ic_public_add'))
+entry/src/main/ets/pages/ManageFoldersPage.ets:89:                Image($r('app.media.ic_public_remove'))
+entry/src/main/ets/pages/EditPage.ets:31:        Image($r('app.media.ic_public_cancel'))
+entry/src/main/ets/pages/EditPage.ets:41:        Text($r('app.string.basic_editor'))
+entry/src/main/ets/pages/EditPage.ets:48:        Image($r('app.media.ic_public_ok'))
+entry/src/main/ets/pages/EditPage.ets:77:        this.ToolTab($r('app.string.crop'), 'crop')
+entry/src/main/ets/pages/EditPage.ets:78:        this.ToolTab($r('app.string.transform'), 'transform')
+entry/src/main/ets/pages/EditPage.ets:79:        this.ToolTab($r('app.string.draw'), 'draw')
+entry/src/main/ets/pages/EditPage.ets:126:      this.ActionButton($r('app.string.free_aspect_ratio'), () => {
+entry/src/main/ets/pages/EditPage.ets:148:      this.ActionButton($r('app.string.rotate_left'), () => {
+entry/src/main/ets/pages/EditPage.ets:151:      this.ActionButton($r('app.string.rotate_right'), () => {
+entry/src/main/ets/pages/EditPage.ets:154:      this.ActionButton($r('app.string.flip_horizontally'), () => {
+entry/src/main/ets/pages/EditPage.ets:157:      this.ActionButton($r('app.string.flip_vertically'), () => {
+entry/src/main/ets/pages/EditPage.ets:171:        Text($r('app.string.draw'))
+entry/src/main/ets/pages/SearchPage.ets:24:        Image($r('app.media.ic_public_arrow_left'))
+entry/src/main/ets/pages/SearchPage.ets:32:        TextInput({ placeholder: $r('app.string.search'), text: this.searchText })
+entry/src/main/ets/pages/SearchPage.ets:58:          Text($r('app.string.no_items_found'))
+entry/src/main/ets/pages/SetWallpaperPage.ets:33:        Image($r('app.media.ic_public_arrow_left'))
+entry/src/main/ets/pages/SetWallpaperPage.ets:41:        Text($r('app.string.set_as_wallpaper'))
+entry/src/main/ets/pages/SetWallpaperPage.ets:48:        Button($r('app.string.ok'))
+entry/src/main/ets/pages/SetWallpaperPage.ets:75:          Text($r('app.string.home_screen'))
+entry/src/main/ets/pages/SetWallpaperPage.ets:89:          Text($r('app.string.lock_screen'))
+entry/src/main/ets/pages/SetWallpaperPage.ets:107:      promptAction.showToast({ message: $r('app.string.wallpaper_set_successfully') });
+entry/src/main/ets/pages/Index.ets:80:          TextInput({ placeholder: $r('app.string.search'), text: this.searchText })
+entry/src/main/ets/pages/Index.ets:87:          Image($r('app.media.ic_public_cancel'))
+entry/src/main/ets/pages/Index.ets:97:          Text($r('app.string.app_launcher_name'))
+entry/src/main/ets/pages/Index.ets:103:          Image($r('app.media.ic_public_search_filled'))
+entry/src/main/ets/pages/Index.ets:112:          Image($r('app.media.ic_public_settings'))
+entry/src/main/ets/pages/Index.ets:138:          Text($r('app.string.no_media_found'))
+entry/src/main/ets/pages/SettingsPage.ets:48:        Image($r('app.media.ic_public_arrow_left'))
+entry/src/main/ets/pages/SettingsPage.ets:56:        Text($r('app.string.settings'))
+entry/src/main/ets/pages/SettingsPage.ets:70:          this.SectionHeader($r('app.string.thumbnails'))
+entry/src/main/ets/pages/SettingsPage.ets:72:          this.SettingToggle($r('app.string.animate_gifs'), this.animateGifs, async (val: boolean) => {
+entry/src/main/ets/pages/SettingsPage.ets:77:          this.SettingToggle($r('app.string.crop_thumbnails'), this.cropThumbnails, async (val: boolean) => {
+entry/src/main/ets/pages/SettingsPage.ets:82:          this.SettingToggle($r('app.string.show_thumbnail_video_duration'), this.showVideoDuration, async (val: boolean) => {
+entry/src/main/ets/pages/SettingsPage.ets:87:          this.SettingToggle($r('app.string.show_media_count'), this.showMediaCount, async (val: boolean) => {
+entry/src/main/ets/pages/SettingsPage.ets:95:          this.SectionHeader($r('app.string.fullscreen_media'))
+entry/src/main/ets/pages/SettingsPage.ets:97:          this.SettingToggle($r('app.string.autoplay_videos'), this.autoplayVideos, async (val: boolean) => {
+entry/src/main/ets/pages/SettingsPage.ets:102:          this.SettingToggle($r('app.string.loop_videos'), this.loopVideos, async (val: boolean) => {
+entry/src/main/ets/pages/SettingsPage.ets:107:          this.SettingToggle($r('app.string.max_brightness'), this.maxBrightness, async (val: boolean) => {
+entry/src/main/ets/pages/SettingsPage.ets:112:          this.SettingToggle($r('app.string.black_background_at_fullscreen'), this.darkBackground, async (val: boolean) => {
+entry/src/main/ets/pages/SettingsPage.ets:127:          this.SettingToggle($r('app.string.delete_empty_folders'), this.deleteEmptyFolders, async (val: boolean) => {
+entry/src/main/ets/pages/SettingsPage.ets:132:          this.SettingToggle($r('app.string.show_recycle_bin'), this.showRecycleBin, async (val: boolean) => {
+entry/src/main/ets/pages/SettingsPage.ets:147:          this.SettingItem($r('app.string.manage_included_folders'), () => {
+entry/src/main/ets/pages/SettingsPage.ets:154:          this.SettingItem($r('app.string.manage_excluded_folders'), () => {
+entry/src/main/ets/pages/SettingsPage.ets:161:          this.SettingItem($r('app.string.manage_hidden_folders'), () => {
+entry/src/main/ets/pages/SettingsPage.ets:213:      Image($r('app.media.ic_public_arrow_right'))
+entry/src/main/ets/pages/VideoPlayerPage.ets:72:          Image($r('app.media.ic_public_arrow_left'))
+entry/src/main/ets/pages/VideoPlayerPage.ets:88:          Image($r('app.media.ic_public_share'))
+entry/src/main/ets/pages/VideoPlayerPage.ets:139:            Image($r('app.media.ic_public_play_last'))
+entry/src/main/ets/pages/VideoPlayerPage.ets:149:              $r('app.media.ic_public_pause') :
+entry/src/main/ets/pages/VideoPlayerPage.ets:150:              $r('app.media.ic_public_play'))
+entry/src/main/ets/pages/VideoPlayerPage.ets:163:            Image($r('app.media.ic_public_play_next'))
+entry/src/main/ets/pages/ViewPagerPage.ets:99:          Image($r('app.media.ic_public_arrow_left'))
+entry/src/main/ets/pages/ViewPagerPage.ets:109:          Image($r('app.media.ic_public_share'))
+entry/src/main/ets/pages/ViewPagerPage.ets:118:          Image($r('app.media.ic_public_edit'))
+entry/src/main/ets/pages/ViewPagerPage.ets:133:          Image($r('app.media.ic_public_more'))
+entry/src/main/ets/pages/ViewPagerPage.ets:156:              $r('app.media.ic_public_favor_filled') :
+entry/src/main/ets/pages/ViewPagerPage.ets:157:              $r('app.media.ic_public_favor'))
+entry/src/main/ets/pages/ViewPagerPage.ets:162:            Text($r('app.string.toggle_favorite'))
+entry/src/main/ets/pages/ViewPagerPage.ets:181:            Image($r('app.media.ic_public_edit'))
+entry/src/main/ets/pages/ViewPagerPage.ets:186:            Text($r('app.string.edit'))
+entry/src/main/ets/pages/ViewPagerPage.ets:203:            Image($r('app.media.ic_public_share'))
+entry/src/main/ets/pages/ViewPagerPage.ets:208:            Text($r('app.string.share'))
+entry/src/main/ets/pages/ViewPagerPage.ets:219:            Image($r('app.media.ic_public_delete'))
+entry/src/main/ets/pages/ViewPagerPage.ets:224:            Text($r('app.string.delete'))
+entry/src/main/ets/pages/ViewPagerPage.ets:261:        Text($r('app.string.properties'))
+entry/src/main/ets/pages/ViewPagerPage.ets:274:        Button($r('app.string.ok'))
+entry/src/main/ets/pages/ViewPagerPage.ets:314:      title: $r('app.string.delete'),
+entry/src/main/ets/pages/ViewPagerPage.ets:315:      message: $r('app.string.confirm_delete'),
+entry/src/main/ets/pages/ViewPagerPage.ets:317:        value: $r('app.string.cancel'),
+entry/src/main/ets/pages/ViewPagerPage.ets:321:        value: $r('app.string.delete'),
+entry/src/main/ets/components/DirectoryGridItem.ets:17:          .alt($r('app.media.startIcon'))
+entry/src/main/ets/components/MediaGridItem.ets:18:        .alt($r('app.media.startIcon'))
+entry/src/main/ets/components/MediaGridItem.ets:42:        Image($r('app.media.ic_public_favor_filled'))
+entry/src/main/ets/components/MediaGridItem.ets:58:        Image($r('app.media.ic_public_select_all'))

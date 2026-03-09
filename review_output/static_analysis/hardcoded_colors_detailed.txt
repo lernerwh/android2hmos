@@ -1,0 +1,157 @@
+# 硬编码颜色值详细清单
+
+## 统计
+- 总计: 99 处
+- 涉及文件: 14 个
+- 高频颜色: 5 种
+
+---
+
+## 按文件分类
+
+### entry/src/main/ets/pages/Index.ets (18处)
+
+**行号 | 代码 | 建议资源名**
+90 | .fillColor('#FFFFFF') | $r('app.color.primary_text')
+100 | .fontColor('#FFFFFF') | $r('app.color.primary_text')
+106 | .fillColor('#FFFFFF') | $r('app.color.primary_text')
+115 | .fillColor('#FFFFFF') | $r('app.color.primary_text')
+124 | .backgroundColor('#FF1B1B1B') | $r('app.color.background')
+131 | .color('#FFE88332') | $r('app.color.accent')
+140 | .fontColor('#B3FFFFFF') | $r('app.color.secondary_text')
+161 | .backgroundColor('#FF1B1B1B') | $r('app.color.background')
+203 | .fontColor('#FFFFFF') | $r('app.color.primary_text')
+209 | .fontColor('#B3FFFFFF') | $r('app.color.secondary_text')
+226 | .divider({ strokeWidth: 0.5, color: '#1FFFFFFF', startMargin: 92 }) | $r('app.color.divider')
+
+---
+
+### entry/src/main/ets/pages/ViewPagerPage.ets (25处)
+
+**行号 | 代码 | 建议资源名**
+146 | .linearGradient({ colors: [['#CC000000', 0.0], ['#00000000', 1.0]] }) | $r('app.color.gradient_dark')
+160 | .fillColor(this.isFavorite ? '#FFE88332' : Color.White) | 条件使用 $r('app.color.accent')
+164 | .fontColor(Color.White) | $r('app.color.primary_text')
+184 | .fillColor(Color.White) | $r('app.color.primary_text')
+188 | .fontColor(Color.White) | $r('app.color.primary_text')
+206 | .fillColor(Color.White) | $r('app.color.primary_text')
+210 | .fontColor(Color.White) | $r('app.color.primary_text')
+222 | .fillColor(Color.White) | $r('app.color.primary_text')
+226 | .fontColor(Color.White) | $r('app.color.primary_text')
+239 | .linearGradient({ colors: [['#CC000000', 0.0], ['#00000000', 1.0]] }) | $r('app.color.gradient_dark')
+252 | .backgroundColor(Color.Black) | $r('app.color.background_black')
+264 | .fontColor('#FFFFFF') | $r('app.color.primary_text')
+283 | .backgroundColor('#FF2B2B2B') | $r('app.color.surface')
+284 | .borderRadius({ topLeft: 16, topRight: 16 }) | 样式值
+288 | .backgroundColor('#66000000') | $r('app.color.overlay_dark')
+299 | .fontColor('#B3FFFFFF') | $r('app.color.secondary_text')
+303 | .fontColor('#FFFFFF') | $r('app.color.primary_text')
+322 | .fontColor: '#FF0000' | $r('app.color.error')
+
+---
+
+### entry/src/main/ets/pages/VideoPlayerPage.ets (15处)
+
+**行号 | 代码 | 建议资源名**
+98 | .linearGradient({ colors: [['#CC000000', 0.0], ['#00000000', 1.0]] }) | $r('app.color.gradient_dark')
+119 | .trackColor('#66FFFFFF') | $r('app.color.track')
+120 | .selectedColor('#FFE88332') | $r('app.color.accent')
+121 | .blockColor('#FFE88332') | $r('app.color.accent')
+180 | .linearGradient({ colors: [['#CC000000', 0.0], ['#00000000', 1.0]] }) | $r('app.color.gradient_dark')
+188 | .backgroundColor(Color.Black) | $r('app.color.background_black')
+
+---
+
+### entry/src/main/ets/pages/SearchPage.ets (10处)
+
+**行号 | 代码 | 建议资源名**
+27 | .fillColor('#FFFFFF') | $r('app.color.primary_text')
+44 | .backgroundColor('#FF1B1B1B') | $r('app.color.background')
+51 | .color('#FFE88332') | $r('app.color.accent')
+60 | .fontColor('#B3FFFFFF') | $r('app.color.secondary_text')
+81 | .backgroundColor('#66000000') | $r('app.color.overlay_dark')
+118 | .backgroundColor('#FF1B1B1B') | $r('app.color.background')
+
+---
+
+### entry/src/main/ets/pages/EditPage.ets (14处)
+
+**行号 | 代码 | 建议资源名**
+34 | .fillColor('#FFFFFF') | $r('app.color.primary_text')
+43 | .fontColor('#FFFFFF') | $r('app.color.primary_text')
+51 | .fillColor('#FFE88332') | $r('app.color.accent')
+60 | .backgroundColor('#FF1B1B1B') | $r('app.color.background')
+83 | .backgroundColor('#FF2B2B2B') | $r('app.color.surface')
+96 | .backgroundColor('#FF1B1B1B') | $r('app.color.background')
+104 | .fontColor(this.selectedTool === tool ? '#FFE88332' : '#FFFFFF') | 条件使用 $r('app.color.accent')
+110 | .color('#FFE88332') | $r('app.color.accent')
+141 | .backgroundColor('#FF2B2B2B') | $r('app.color.surface')
+163 | .backgroundColor('#FF2B2B2B') | $r('app.color.surface')
+173 | .fontColor('#FFFFFF') | $r('app.color.primary_text')
+176 | .fontColor('#66FFFFFF') | $r('app.color.tertiary_text')
+182 | .backgroundColor('#FF2B2B2B') | $r('app.color.surface')
+191 | .fontColor('#FFFFFF') | $r('app.color.primary_text')
+
+---
+
+### entry/src/main/ets/components/MediaGridItem.ets (8处)
+
+**行号 | 代码 | 建议资源名**
+25 | .backgroundColor('#66000000') | $r('app.color.overlay_dark')
+36 | .backgroundColor('#66000000') | $r('app.color.overlay_dark')
+45 | .fillColor('#FFE88332') | $r('app.color.accent')
+55 | .backgroundColor('#33E88332') | $r('app.color.selection_overlay')
+61 | .fillColor('#FFE88332') | $r('app.color.accent')
+
+---
+
+## 建议的 color.json 配置
+
+```json
+{
+  "color": [
+    { "name": "primary_text", "value": "#FFFFFF" },
+    { "name": "secondary_text", "value": "#B3FFFFFF" },
+    { "name": "tertiary_text", "value": "#66FFFFFF" },
+    { "name": "background", "value": "#1B1B1B" },
+    { "name": "background_black", "value": "#000000" },
+    { "name": "surface", "value": "#2B2B2B" },
+    { "name": "accent", "value": "#E88332" },
+    { "name": "error", "value": "#FF0000" },
+    { "name": "overlay_dark", "value": "#66000000" },
+    { "name": "selection_overlay", "value": "#33E88332" },
+    { "name": "divider", "value": "#1FFFFFFF" },
+    { "name": "track", "value": "#66FFFFFF" },
+    { "name": "gradient_dark", "value": "#CC000000" }
+  ]
+}
+```
+
+---
+
+## 批量替换脚本
+
+```bash
+#!/bin/bash
+# 将硬编码颜色替换为资源引用
+
+cd entry/src/main/ets
+
+# 白色文字
+find pages components -name "*.ets" -exec sed -i '' "s/\.fontColor('#FFFFFF')/.fontColor(\$r('app.color.primary_text'))/g" {} \;
+find pages components -name "*.ets" -exec sed -i '' "s/\.fillColor('#FFFFFF')/.fillColor(\$r('app.color.primary_text'))/g" {} \;
+
+# 背景色
+find pages components -name "*.ets" -exec sed -i '' "s/\.backgroundColor('#FF1B1B1B')/.backgroundColor(\$r('app.color.background'))/g" {} \;
+
+# 强调色
+find pages components -name "*.ets" -exec sed -i '' "s/\.color('#FFE88332')/.color(\$r('app.color.accent'))/g" {} \;
+find pages components -name "*.ets" -exec sed -i '' "s/\.fillColor('#FFE88332')/.fillColor(\$r('app.color.accent'))/g" {} \;
+
+# 次要文字
+find pages components -name "*.ets" -exec sed -i '' "s/\.fontColor('#B3FFFFFF')/.fontColor(\$r('app.color.secondary_text'))/g" {} \;
+
+echo "Color replacement complete"
+```
+
+注意: 运行脚本前请确保已创建 color.json 文件并包含所需颜色定义。
